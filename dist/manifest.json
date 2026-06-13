@@ -1,0 +1,15 @@
+{
+  "name": "SnapNote Pro",
+  "short_name": "SnapNote Pro",
+  "description": "Visual note-taking with photo attachments",
+  "start_url": "/snapnote-pro/",
+  "scope": "/snapnote-pro/",
+  "display": "standalone",
+  "background_color": "#080810",
+  "theme_color": "#f59e0b",
+  "orientation": "any",
+  "icons": [
+    {"src": "/snapnote-pro/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/snapnote-pro/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
